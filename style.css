@@ -221,3 +221,18 @@ a {
     }
 
 }
+/* PUBLICATION LOGO */
+
+header.site-header {
+    background-color: #ffffff;
+    padding: 25px 20px;
+    border-bottom: 3px solid var(--gold);
+}
+
+.site-logo {
+    display: block;
+    width: 100%;
+    max-width: 850px;
+    height: auto;
+    margin: 0 auto;
+}
