@@ -1,4 +1,23 @@
-/* EM GROWTH NOTES — MAIN STYLESHEET */
+/* =====================================
+   EM GROWTH NOTES
+   BRAND IDENTITY & WEBSITE DESIGN
+   ===================================== */
+
+/* COLOUR PALETTE */
+
+:root {
+    --navy: #10243a;
+    --navy-light: #193650;
+    --gold: #b99a62;
+    --gold-light: #d2b982;
+    --white: #ffffff;
+    --background: #f4f5f7;
+    --text: #303944;
+    --muted: #687482;
+    --border: #e1e5e9;
+}
+
+/* GENERAL SETTINGS */
 
 * {
     margin: 0;
@@ -6,122 +25,199 @@
     box-sizing: border-box;
 }
 
-body {
-    font-family: Arial, Helvetica, sans-serif;
-    background-color: #f5f6f8;
-    color: #252b35;
-    line-height: 1.7;
+html {
+    scroll-behavior: smooth;
 }
 
-/* HEADER */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.75;
+    font-size: 16px;
+}
+
+/* PUBLICATION HEADER */
 
 header {
-    background-color: #10243a;
-    color: #ffffff;
+    background: var(--navy);
+    color: var(--white);
     text-align: center;
-    padding: 55px 20px;
+    padding: 65px 20px 55px;
+    border-bottom: 4px solid var(--gold);
 }
 
 header h1 {
     font-family: Georgia, serif;
-    font-size: 38px;
-    letter-spacing: 3px;
+    font-size: 42px;
+    font-weight: normal;
+    letter-spacing: 4px;
     margin-bottom: 12px;
 }
 
 header p:first-of-type {
-    font-size: 12px;
-    letter-spacing: 2px;
-    color: #c5a66b;
-    margin-bottom: 12px;
+    color: var(--gold-light);
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2.5px;
+    margin-bottom: 18px;
 }
 
 header p:last-of-type {
     font-family: Georgia, serif;
-    font-size: 19px;
+    font-size: 20px;
+    font-style: italic;
+    color: #e1e5eb;
 }
 
-/* NAVIGATION */
+/* MAIN NAVIGATION */
 
 nav {
-    background-color: #ffffff;
-    padding: 16px 10px;
+    background: var(--white);
+    padding: 17px 15px;
     text-align: center;
-    border-bottom: 1px solid #dddddd;
+    border-bottom: 1px solid var(--border);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
 }
 
 nav a {
     display: inline-block;
-    color: #10243a;
+    color: var(--navy);
     text-decoration: none;
-    margin: 5px 12px;
-    font-size: 14px;
+    margin: 5px 11px;
+    font-size: 13px;
     font-weight: bold;
+    transition: color 0.2s ease;
 }
 
 nav a:hover {
-    color: #b18b4b;
+    color: var(--gold);
 }
 
 /* MAIN CONTENT */
 
 main {
-    max-width: 1100px;
-    margin: 40px auto;
+    max-width: 1120px;
+    margin: 50px auto;
     padding: 0 25px;
 }
 
+/* CONTENT SECTIONS */
+
 section {
-    background-color: #ffffff;
-    padding: 35px;
-    margin-bottom: 25px;
-    border: 1px solid #e5e7eb;
+    background: var(--white);
+    padding: 40px;
+    margin-bottom: 28px;
+    border: 1px solid var(--border);
+    border-radius: 3px;
 }
 
 section h2 {
     font-family: Georgia, serif;
-    color: #10243a;
-    font-size: 25px;
-    margin-bottom: 15px;
+    color: var(--navy);
+    font-size: 27px;
+    font-weight: normal;
+    margin-bottom: 18px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid var(--gold);
+}
+
+section h3 {
+    color: var(--navy);
+    font-family: Georgia, serif;
+    font-size: 21px;
+    margin: 20px 0 10px;
 }
 
 section p {
-    margin-bottom: 12px;
+    margin-bottom: 15px;
+}
+
+section p:last-child {
+    margin-bottom: 0;
+}
+
+/* TEXT EMPHASIS */
+
+strong {
+    color: var(--navy);
 }
 
 /* FOOTER */
 
 footer {
-    background-color: #10243a;
-    color: #ffffff;
+    background: var(--navy);
+    color: var(--white);
     text-align: center;
-    padding: 30px 20px;
+    padding: 38px 20px;
+    border-top: 3px solid var(--gold);
     font-size: 14px;
 }
 
 footer p:last-child {
-    color: #c5a66b;
+    color: var(--gold-light);
+    font-family: Georgia, serif;
+    font-style: italic;
+    margin-top: 5px;
 }
 
-/* MOBILE DISPLAY */
+/* LINKS */
 
-@media (max-width: 600px) {
+a {
+    transition: color 0.2s ease;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 45px 15px;
+    }
 
     header h1 {
-        font-size: 27px;
+        font-size: 30px;
+        letter-spacing: 2px;
+    }
+
+    header p:first-of-type {
+        font-size: 9px;
+        letter-spacing: 1.5px;
+    }
+
+    header p:last-of-type {
+        font-size: 17px;
+    }
+
+    nav {
+        padding: 12px 8px;
     }
 
     nav a {
         margin: 6px;
-        font-size: 13px;
+        font-size: 12px;
+    }
+
+    main {
+        margin: 25px auto;
+        padding: 0 14px;
     }
 
     section {
-        padding: 22px;
+        padding: 25px 20px;
+        margin-bottom: 18px;
     }
 
     section h2 {
-        font-size: 21px;
+        font-size: 23px;
+    }
+
+    section h3 {
+        font-size: 19px;
+    }
+
+    footer {
+        padding: 30px 15px;
     }
 
 }
